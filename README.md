@@ -4,8 +4,8 @@ CampusLink KE is a student networking platform designed to help university and c
 
 ## Project Links
 
-- **Live Website:** https://skysparl.github.io/CampusLink-KE-Frontend/
-- **Frontend GitHub Repository:** https://github.com/Skysparl/CampusLink-KE-Frontend
+- **Live Website:** https://justbeltercodes.github.io/CampusLink-KE-Frontend/
+- **Frontend GitHub Repository:** https://github.com/justBeltercodes/CampusLink-KE-Frontend
 - **Backend GitHub Repository:** https://github.com/Skysparl/CampusLink-KE-Backend
 - **Live Backend API:** https://campuslink-ke-backend.onrender.com
 - **Interactive API Documentation (Swagger):** https://campuslink-ke-backend.onrender.com/docs
@@ -64,7 +64,7 @@ GitHub Actions automates frontend checks and deployment, including:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Skysparl/CampusLink-KE-Frontend.git
+   git clone https://github.com/justBeltercodes/CampusLink-KE-Frontend.git
    ```
 
 2. Navigate into the project:
